@@ -11,11 +11,80 @@
 
 <body>
 
-    <h1>💈 BARBER BRAM 💈</h1>
+    <header>
+        <h1>BARBER<h1><h1>BRAM<h1>
+        
+        
+    </header>
 
-    <p>Tu estilo, nuestra pasión</p>
+    <nav>
+        <ul>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#horarios">Horarios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <section id="servicios">
+        <h2>Nuestros Servicios</h2>
+        <div class="servicios-grid">
+            <div class="servicio-card">
+                <h3>Corte Clásico</h3>
+                <p>$15.000</p>
+            </div>
+            <div class="servicio-card">
+                <h3>Corte + Barba</h3>
+                <p>$25.000</p>
+            </div>
+            <div class="servicio-card">
+                <h3>Afeitado</h3>
+                <p>$12.000</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria">
+    <h2>Galería</h2>
+    <div class="carrusel">
+        <button class="carrusel-btn prev" onclick="cambiarSlide(-1)">&#10094;</button>
+
+        <div class="carrusel-track">
+            <img src="img/images 1.jpg" class="carrusel-img activa" alt="Corte de cabello 1">
+            <img src="img/images 2.jpg" class="carrusel-img" alt="Corte de cabello 2">
+            <img src="img/images 3.jpg" class="carrusel-img" alt="Corte de cabello 3">
+        </div>
+
+        <button class="carrusel-btn next" onclick="cambiarSlide(1)">&#10095;</button>
+    </div>
+
+    <div class="carrusel-puntos" id="puntos-carrusel"></div>
+</section>
+
+    <section id="horarios">
+        <h2>Horarios de Atención</h2>
+        <p>Lunes a Viernes: 9:00 am - 7:00 pm</p>
+        <p>Sábados: 9:00 am - 5:00 pm</p>
+        <p>Domingos: Cerrado</p>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>📍 Dirección: Calle Falsa 123</p>
+        <p>📞 Teléfono: 300 123 4567</p>
+    </section>
+
+    <a href="https://wa.me/573001234567?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Barber%20Bram"
+   class="btn-whatsapp"
+   target="_blank"
+   aria-label="Reservar por WhatsApp">
+    <img src="img/whatsapp.jpg" alt="Icono de WhatsApp" class="icono-wsp">
+    <span class="texto-wsp">Reservar</span>
+</a>
+
+    <footer>
+        <p>&copy; 2026 Barber Bram. Todos los derechos reservados.</p>
+    </footer>
 
     <script src="js/script.js"></script>
-
 </body>
-</html>

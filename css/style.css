@@ -1,0 +1,289 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #121212;
+    color: #f5f5f5;
+}
+
+header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url('../img/fondo\ de\ la\ barberia.jpg');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 60px 20px;
+    border-bottom: 3px solid #c9a24b;
+}
+
+header h1 {
+    color: #c9a24b;
+    font-size: 3.5rem;
+    font-family: 'Courier New', sans-serif;
+    letter-spacing: 120px;
+}
+
+nav {
+    background-color: #1a1a1a;
+    text-align: center;
+    padding: 15px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c9a24b;
+}
+
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #c9a24b;
+    margin-bottom: 30px;
+}
+
+.servicios-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.servicio-card {
+    background-color: #1e1e1e;
+    padding: 25px;
+    border-radius: 10px;
+    width: 200px;
+}
+
+.galeria-grid {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.galeria-grid img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+footer {
+    background-color: #000;
+    text-align: center;
+    padding: 20px;
+    color: #888;
+}
+
+.btn-whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #25d366;
+    color: #000000;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    z-index: 999;
+    animation: pulso 2s infinite;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1ebe5b;
+    transform: scale(1.08);
+}
+
+.icono-wsp {
+    width: 22px;
+    height: 22px;
+    object-fit: cover;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+@keyframes pulso {
+    0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6);
+    }
+    70% {
+        box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
+
+/* ===== RESPONSIVE - TABLETS Y MÓVILES ===== */
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    header p {
+        font-size: 0.95rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 12px;
+        padding: 10px 0;
+    }
+
+    section {
+        padding: 35px 15px;
+    }
+
+    section h2 {
+        font-size: 1.5rem;
+    }
+
+    .servicios-grid {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .servicio-card {
+        width: 90%;
+        max-width: 280px;
+    }
+
+    .galeria-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .galeria-grid img {
+        width: 90%;
+        max-width: 300px;
+        height: 200px;
+    }
+
+    .btn-whatsapp {
+        bottom: 15px;
+        right: 15px;
+        padding: 12px 16px;
+        font-size: 0.9rem;
+    }
+}
+
+/* ===== CELULARES PEQUEÑOS ===== */
+@media (max-width: 400px) {
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .btn-whatsapp .texto-wsp {
+        display: none;
+    }
+
+    .btn-whatsapp {
+        padding: 14px;
+        border-radius: 50%;
+    }
+}
+
+.carrusel {
+    position: relative;
+    max-width: 300px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carrusel-track {
+    position: relative;
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.carrusel-img {
+    position: absolute;
+    top: 10;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.carrusel-img.activa {
+    opacity: 1;
+}
+
+.carrusel-btn {
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #c9a24b;
+    border: none;
+    font-size: 1.5rem;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 50%;
+    z-index: 10;
+    transition: background-color 0.2s ease;
+}
+
+.carrusel-btn:hover {
+    background-color: #c9a24b;
+    color: #000;
+}
+
+.carrusel-btn.prev {
+    margin-right: -25px;
+}
+
+.carrusel-btn.next {
+    margin-left: -25px;
+}
+
+.carrusel-puntos {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.punto {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #555;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.punto.activo {
+    background-color: #c9a24b;
+}
